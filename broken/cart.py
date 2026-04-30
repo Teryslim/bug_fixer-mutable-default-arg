@@ -6,7 +6,9 @@ leaks into the next.
 """
 
 
-def add_item(name, items=[]):
+def add_item(name, items=None):
+    if items is None:
+        items = []
     items.append(name)
     return items
 
