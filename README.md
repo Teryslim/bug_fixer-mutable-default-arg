@@ -1,2 +1,14 @@
 # bug_fixer-mutable-default-arg
-Repro + fix for shared mutable default argument bug in Python
+
+Reproduction + minimal fix for the classic Python "shared mutable default
+argument" bug.
+
+- `broken/cart.py` — broken state on `main`
+- `tests/test_bug.py` — regression test (fails on broken, passes after fix)
+- branch `fix/default-none` — minimal patch
+
+Run:
+
+```bash
+python -m pytest tests/ -v
+```
